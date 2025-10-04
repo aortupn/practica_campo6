@@ -1,0 +1,14 @@
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\bin\Debug\net8.0\InventarioTienda.exe
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\bin\Debug\net8.0\InventarioTienda.deps.json
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\bin\Debug\net8.0\InventarioTienda.runtimeconfig.json
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\bin\Debug\net8.0\InventarioTienda.dll
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\bin\Debug\net8.0\InventarioTienda.pdb
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.dll
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\refint\InventarioTienda.dll
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.pdb
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\InventarioTienda.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Universidad\Repos\practica_campo6\InventarioTienda\obj\Debug\net8.0\ref\InventarioTienda.dll
